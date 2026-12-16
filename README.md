@@ -33,3 +33,6 @@ I am an aspiring Software QA Tester with a background in Business Computing. I a
 ## Career Goal
 To grow into a professional Quality Assurance Engineer.
 
+## Current Learning
+-Software Testing Workflows
+
