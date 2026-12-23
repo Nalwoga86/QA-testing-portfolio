@@ -1,0 +1,24 @@
+name: QA Portfolio Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  portfolio-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check README exists
+        run: |
+          if [ -f README.md ]; then
+            echo "README file found!"
+          else
+            echo "README file missing!"
+            exit 1
+          fi
